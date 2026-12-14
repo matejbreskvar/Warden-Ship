@@ -501,8 +501,10 @@ footer {
   <div class="section-head scrim reveal">
     <p class="eyebrow">Measured, not claimed</p>
     <h2>What the models actually do</h2>
-    <p class="measure muted">Every figure below is from a held-out test set with artist-disjoint
-    splits, seed 42. The raw artifacts are committed in the repository so anyone can check them.</p>
+    <p class="measure muted">Every figure below is from a held-out test set. For classification and
+    retrieval it is a random image-level split (seed 42), so nearly all test paintings are by
+    painters who also appear in training. The year head is tested on an artist-disjoint split.
+    The raw artifacts are committed in the repository so anyone can check them.</p>
   </div>
 
   <div class="reveal">
