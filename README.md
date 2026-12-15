@@ -135,8 +135,10 @@ time.
 
 ## Measured results
 
-Every model was evaluated on the same **12,680-image held-out test set**
-(artist-disjoint splits, seed 42). Raw artifacts are in
+Every model except the year head was evaluated on the same **12,680-image
+held-out test set**, a random image-level split (seed 42), so nearly all test
+paintings are by painters who also appear in training. The year head uses an
+artist-disjoint split. Raw artifacts are in
 [`docs/evaluation/`](docs/evaluation/); the analysis is in
 [`docs/model-evaluation.md`](docs/model-evaluation.md).
 
